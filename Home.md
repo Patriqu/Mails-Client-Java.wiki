@@ -1,1 +1,1 @@
-Projekt implementujacy protokół poczty e-mail w Javie.
+A project implementing messages protocol in Java.
