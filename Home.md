@@ -1,1 +1,1 @@
-A project implementing messages protocol in Java.
+A project implementing protocol of messages in Java.
