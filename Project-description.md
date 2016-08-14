@@ -1,2 +1,2 @@
-A Java project which implements my own protocol for sending and receiving messages, between client and server, similar to e-mail which supports attachments.
+A Java project which implements my own protocol similar to e-mail for sending and receiving messages, between client and server, with attachments support.
 
